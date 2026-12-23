@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1198 470" width="1198" height="470" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1198" height="470" fill="#ffffff"/>
+<text x="599" y="34" text-anchor="middle" font-size="21" font-weight="700" fill="#0f172a">Combat robot wiring</text>
+<rect x="484" y="70" width="230" height="344" rx="10" fill="#0f766e"/>
+<text x="599" y="60" text-anchor="middle" font-size="16" font-weight="700" fill="#0f766e">Arduino Uno</text>
+<rect x="24" y="70" width="270" height="146" rx="8" fill="#f8fafc" stroke="#2563eb" stroke-width="2"/>
+<text x="159" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">BTS7960 (right)</text>
+<line x1="294" y1="114" x2="484" y2="114" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="114" r="3.5" fill="#2563eb"/><circle cx="484" cy="114" r="3.5" fill="#fbbf24"/>
+<text x="284" y="118" text-anchor="end" font-size="12.5" fill="#0f172a">L_EN</text>
+<text x="494" y="118" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D8</text>
+<line x1="294" y1="140" x2="484" y2="140" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="140" r="3.5" fill="#2563eb"/><circle cx="484" cy="140" r="3.5" fill="#fbbf24"/>
+<text x="284" y="144" text-anchor="end" font-size="12.5" fill="#0f172a">R_EN</text>
+<text x="494" y="144" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D12</text>
+<line x1="294" y1="166" x2="484" y2="166" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="166" r="3.5" fill="#2563eb"/><circle cx="484" cy="166" r="3.5" fill="#fbbf24"/>
+<text x="284" y="170" text-anchor="end" font-size="12.5" fill="#0f172a">LPWM</text>
+<text x="494" y="170" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D10</text>
+<line x1="294" y1="192" x2="484" y2="192" stroke="#2563eb" stroke-width="2"/>
+<circle cx="294" cy="192" r="3.5" fill="#2563eb"/><circle cx="484" cy="192" r="3.5" fill="#fbbf24"/>
+<text x="284" y="196" text-anchor="end" font-size="12.5" fill="#0f172a">RPWM</text>
+<text x="494" y="196" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D11</text>
+<rect x="24" y="234" width="270" height="110" rx="8" fill="#f8fafc" stroke="#d97706" stroke-width="2"/>
+<text x="159" y="256" text-anchor="middle" font-size="14" font-weight="700" fill="#d97706">Weapon ESC</text>
+<line x1="294" y1="278" x2="484" y2="278" stroke="#d97706" stroke-width="2"/>
+<circle cx="294" cy="278" r="3.5" fill="#d97706"/><circle cx="484" cy="278" r="3.5" fill="#fbbf24"/>
+<text x="284" y="282" text-anchor="end" font-size="12.5" fill="#0f172a">Signal</text>
+<text x="494" y="282" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">D9</text>
+<line x1="294" y1="304" x2="484" y2="304" stroke="#d97706" stroke-width="2"/>
+<circle cx="294" cy="304" r="3.5" fill="#d97706"/><circle cx="484" cy="304" r="3.5" fill="#fbbf24"/>
+<text x="284" y="308" text-anchor="end" font-size="12.5" fill="#0f172a">Signal GND</text>
+<text x="494" y="308" text-anchor="start" font-size="12.5" font-weight="700" fill="#ffffff">GND</text>
+<text x="159" y="336" text-anchor="middle" font-size="11" fill="#475569">ESC powers the brushless motor</text>
+<rect x="904" y="70" width="270" height="146" rx="8" fill="#f8fafc" stroke="#16a34a" stroke-width="2"/>
+<text x="1039" y="92" text-anchor="middle" font-size="14" font-weight="700" fill="#16a34a">BTS7960 (left)</text>
+<line x1="904" y1="114" x2="714" y2="114" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="114" r="3.5" fill="#16a34a"/><circle cx="714" cy="114" r="3.5" fill="#fbbf24"/>
+<text x="914" y="118" text-anchor="start" font-size="12.5" fill="#0f172a">L_EN</text>
+<text x="704" y="118" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">D3</text>
+<line x1="904" y1="140" x2="714" y2="140" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="140" r="3.5" fill="#16a34a"/><circle cx="714" cy="140" r="3.5" fill="#fbbf24"/>
+<text x="914" y="144" text-anchor="start" font-size="12.5" fill="#0f172a">R_EN</text>
+<text x="704" y="144" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">D4</text>
+<line x1="904" y1="166" x2="714" y2="166" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="166" r="3.5" fill="#16a34a"/><circle cx="714" cy="166" r="3.5" fill="#fbbf24"/>
+<text x="914" y="170" text-anchor="start" font-size="12.5" fill="#0f172a">LPWM</text>
+<text x="704" y="170" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">D5</text>
+<line x1="904" y1="192" x2="714" y2="192" stroke="#16a34a" stroke-width="2"/>
+<circle cx="904" cy="192" r="3.5" fill="#16a34a"/><circle cx="714" cy="192" r="3.5" fill="#fbbf24"/>
+<text x="914" y="196" text-anchor="start" font-size="12.5" fill="#0f172a">RPWM</text>
+<text x="704" y="196" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">D6</text>
+<rect x="904" y="234" width="270" height="162" rx="8" fill="#f8fafc" stroke="#9333ea" stroke-width="2"/>
+<text x="1039" y="256" text-anchor="middle" font-size="14" font-weight="700" fill="#9333ea">HC-05 Bluetooth</text>
+<line x1="904" y1="278" x2="714" y2="278" stroke="#9333ea" stroke-width="2"/>
+<circle cx="904" cy="278" r="3.5" fill="#9333ea"/><circle cx="714" cy="278" r="3.5" fill="#fbbf24"/>
+<text x="914" y="282" text-anchor="start" font-size="12.5" fill="#0f172a">VCC</text>
+<text x="704" y="282" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">5V</text>
+<line x1="904" y1="304" x2="714" y2="304" stroke="#9333ea" stroke-width="2"/>
+<circle cx="904" cy="304" r="3.5" fill="#9333ea"/><circle cx="714" cy="304" r="3.5" fill="#fbbf24"/>
+<text x="914" y="308" text-anchor="start" font-size="12.5" fill="#0f172a">GND</text>
+<text x="704" y="308" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">GND</text>
+<line x1="904" y1="330" x2="714" y2="330" stroke="#9333ea" stroke-width="2"/>
+<circle cx="904" cy="330" r="3.5" fill="#9333ea"/><circle cx="714" cy="330" r="3.5" fill="#fbbf24"/>
+<text x="914" y="334" text-anchor="start" font-size="12.5" fill="#0f172a">TXD</text>
+<text x="704" y="334" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">D0 (RX)</text>
+<line x1="904" y1="356" x2="714" y2="356" stroke="#9333ea" stroke-width="2"/>
+<circle cx="904" cy="356" r="3.5" fill="#9333ea"/><circle cx="714" cy="356" r="3.5" fill="#fbbf24"/>
+<text x="914" y="360" text-anchor="start" font-size="12.5" fill="#0f172a">RXD (via 1k/2k divider)</text>
+<text x="704" y="360" text-anchor="end" font-size="12.5" font-weight="700" fill="#ffffff">D1 (TX)</text>
+<text x="1039" y="388" text-anchor="middle" font-size="11" fill="#475569">Unplug TXD while uploading</text>
+<text x="599" y="450" text-anchor="middle" font-size="12.5" fill="#b91c1c">Motors and ESC run from the LiPo; logic from a 5 V BEC; common GND.</text>
+</svg>
